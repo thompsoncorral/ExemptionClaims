@@ -40,9 +40,10 @@ a { color: inherit; }
 /* Hero */
 .hero { text-align: center; padding: 60px 0 50px; background: linear-gradient(180deg, #0d2b52 0%, #0a2140 100%); color: #fff; margin-bottom: 70px; }
 .hero-img { width: 140px; height: auto; display: block; margin: 0 auto 18px; }
-.hero-slide { display: none; color: inherit; text-decoration: none; min-height: 130px; }
-.hero-slide.active { display: block; animation: fadeIn 0.5s ease; }
-@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+/* All slides share one spot, so the banner is always as tall as the tallest slide and the page never jumps */
+.hero-slides { display: grid; }
+.hero-slide { grid-area: 1 / 1; display: block; color: inherit; text-decoration: none; align-self: center; visibility: hidden; opacity: 0; transition: opacity 0.5s ease, visibility 0.5s; }
+.hero-slide.active { visibility: visible; opacity: 1; }
 .hero h1 { font-size: 2.2rem; font-weight: 800; color: #fff; margin: 0 0 22px; line-height: 1.25; }
 .hero .tagline { color: var(--gold); font-size: 1rem; margin: 0 0 10px; }
 .hero .lede { color: #8fa4bf; font-size: 0.95rem; margin: 0; }
