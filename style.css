@@ -197,6 +197,7 @@ a { color: inherit; }
 .purchase-blurb { margin: 0 0 16px; }
 .purchase-btn { display: block; width: 100%; padding: 16px; font-size: 1.05rem; font-weight: 700; color: #fff; background: var(--blue); border: none; border-radius: 10px; cursor: pointer; }
 .purchase-btn:disabled { opacity: 0.85; cursor: default; }
+#guide .purchase-block { margin: 10px 0 44px; }
 
 /* Disclaimer section (single page) */
 .disclaimer-section { margin-bottom: 70px; scroll-margin-top: 16px; }
