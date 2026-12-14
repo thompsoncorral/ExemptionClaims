@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Old one-page-per-topic copies; the real content lives on the home page
+Disallow: /pages/
+
+Sitemap: https://www.militarydraftexemptions.com/sitemap.xml

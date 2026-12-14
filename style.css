@@ -44,7 +44,7 @@ a { color: inherit; }
 .hero-slides { display: grid; }
 .hero-slide { grid-area: 1 / 1; display: block; color: inherit; text-decoration: none; align-self: center; visibility: hidden; opacity: 0; transition: opacity 0.5s ease, visibility 0.5s; }
 .hero-slide.active { visibility: visible; opacity: 1; }
-.hero h1 { font-size: 2.2rem; font-weight: 800; color: #fff; margin: 0 0 22px; line-height: 1.25; }
+.hero h1, .hero .slide-title { font-size: 2.2rem; font-weight: 800; color: #fff; margin: 0 0 22px; line-height: 1.25; }
 .hero .tagline { color: var(--gold); font-size: 1rem; margin: 0 0 10px; }
 .hero .lede { color: #8fa4bf; font-size: 0.95rem; margin: 0; }
 .dots { display: flex; justify-content: center; gap: 10px; margin-top: 30px; }
@@ -209,6 +209,6 @@ footer { text-align: center; color: var(--gray); font-size: 0.8rem; padding: 30p
 @media (max-width: 600px) {
   .mainnav { gap: 16px; }
   .mainnav a { font-size: 0.85rem; }
-  .hero h1 { font-size: 1.8rem; }
+  .hero h1, .hero .slide-title { font-size: 1.8rem; }
   .calc { padding: 26px 20px; }
 }
