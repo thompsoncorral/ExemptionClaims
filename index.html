@@ -520,8 +520,24 @@
   </main>
 
   <footer id="disclaimer">
-    <div class="wrap">For informational and entertainment purposes only. Not legal advice. Not affiliated with the Selective Service System or any government agency. <a href="#disclaimer-section">Full disclaimer</a></div>
+    <div class="wrap">For informational and entertainment purposes only. Not legal advice. Not affiliated with the Selective Service System or any government agency. <a href="#disclaimer-section">Full disclaimer</a>
+      <div id="visit-counter" class="visit-counter"></div>
+    </div>
   </footer>
+  <script>
+    // GoatCounter visitor count (total for the whole site)
+    (function () {
+      var tries = 0;
+      var t = setInterval(function () {
+        if (window.goatcounter && window.goatcounter.visit_count) {
+          clearInterval(t);
+          window.goatcounter.visit_count({ append: '#visit-counter', type: 'html', path: 'TOTAL', no_branding: true });
+        } else if (++tries > 100) {
+          clearInterval(t);
+        }
+      }, 100);
+    })();
+  </script>
 
   <script src="script.js"></script>
 </body>

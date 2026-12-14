@@ -212,3 +212,7 @@ footer { text-align: center; color: var(--gray); font-size: 0.8rem; padding: 30p
   .hero h1, .hero .slide-title { font-size: 1.8rem; }
   .calc { padding: 26px 20px; }
 }
+
+/* Visitor counter */
+.visit-counter { margin-top: 12px; display: flex; justify-content: center; }
+.visit-counter iframe { border: 0; max-width: 100%; }
